@@ -4,6 +4,7 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/Prob-Quest/',
   plugins: [react(), basicSsl()],
   resolve: {
     dedupe: ['three', '@react-three/fiber'],
